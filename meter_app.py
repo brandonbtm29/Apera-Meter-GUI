@@ -1,7 +1,7 @@
 import sys
 import os
 
-__version__ = "1.5.0"  # single source of truth; read by pyproject.toml
+__version__ = "1.6.0"  # single source of truth; read by pyproject.toml
 
 # Columns of Sessions/dataset_session_*/readings.csv (Auto-Record OCR Training Dataset / Manual Snap).
 # The first five are the original format ("screen_val" holds the reading in mS/cm). The rest label each

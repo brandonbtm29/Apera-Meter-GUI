@@ -6,6 +6,12 @@ bump the first. The format is based on [Keep a Changelog](https://keepachangelog
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-12-22
+
+Camera OCR review tools and signed updates. The new camera code (the extra Auto-Record columns and
+full-resolution crops, the live OCR check and the Dataset Curation review tools) has only been tested with
+simulated meters and camera frames so far, not on a real meter and camera.
+
 ### Security
 - **Updates install only signed releases.** The release's commit must be signed with one of the keys
   in `.github/allowed_signers`, checked against the copy this computer already has, so a new release
@@ -264,7 +270,9 @@ with Claude (Anthropic).
 - Personal email addresses, home-folder paths and machine names were removed from the files and
   the git history. Commit IDs before this release changed as a result.
 
-[Unreleased]: https://github.com/brandonbtm29/Apera-Meter-GUI/compare/v1.4.2...HEAD
+[Unreleased]: https://github.com/brandonbtm29/Apera-Meter-GUI/compare/v1.6.0...HEAD
+[1.6.0]: https://github.com/brandonbtm29/Apera-Meter-GUI/compare/v1.5.0...v1.6.0
+[1.5.0]: https://github.com/brandonbtm29/Apera-Meter-GUI/compare/v1.4.2...v1.5.0
 [1.4.2]: https://github.com/brandonbtm29/Apera-Meter-GUI/compare/v1.4.1...v1.4.2
 [1.4.1]: https://github.com/brandonbtm29/Apera-Meter-GUI/compare/v1.4.0...v1.4.1
 [1.4.0]: https://github.com/brandonbtm29/Apera-Meter-GUI/compare/v1.3.0...v1.4.0
